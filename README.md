@@ -11,23 +11,15 @@
 
 - I know: *Python3, web languages (e.g HTML, CSS, JS), linux systems (using Arch on my laptop), Windows administrating*
 
-- Using Windows PC as main, and Late 2008 Macbook to development xD
+- Using Windows PC as main, and Late 2008 Macbook for development xD
 
-- Using my home server for few projects
-
-Home lab configuration:
-  - CPU: 2x Intel Xeon X5660
-  - RAM: around 20-24GB
-  - Storage: 1TB WD BLACK 7200rpm
-  - MB: Supermicro X8DTL-iF
-
+No more homelab :(
   
 
 ### What i'm doing rn?
 *Remark: I'm very lazy person.* 
 - Trying to code some python projects rarely
 - I create sites for my own projects, if needed
-- Maintain my own homelab
 - Having fun :D
 
 
