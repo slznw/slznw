@@ -12,7 +12,7 @@
 
 - Using Windows PC as main
 
-- Using agent AI for assistance. All tests ran by myself. Everything designed by me, ai assisted.
+- Using agent AI for assistance. All tests ran by myself. **Everything designed by me**, *ai assisted.*
 
 - interested in taking part in porting games to legacy consoles (PS3, PS Vita, PSP, etc...)
   
@@ -25,9 +25,9 @@
 - Having fun :D
 
 ### Homelab specs
-- CPU: *Intel i3-4130*
-- RAM: *8GB DDR3 1600mhz*
-- Storage: *120GB SSD + 1TB HDD*
+- CPU: **Intel i3-4130**
+- RAM: **8GB DDR3 1600mhz**
+- Storage: **120GB SSD + 1TB HDD**
 
 
 p.s This page will be improved or updated sometimes
