@@ -8,21 +8,26 @@
 
 ### Few things about me:
 
-- I know: *Python3, web languages (e.g HTML, CSS, JS), linux systems (using Arch on my laptop), Windows administrating (a little)*
+- I know: *Python3, web languages (e.g HTML, CSS, JS), linux systems (using on my laptop), Windows administrating (a little), homelabbing for fun*
 
 - Using Windows PC as main
 
-- Using agent AI for assistance. All tests ran by myself.
+- Using agent AI for assistance. All tests ran by myself. Everything designed by me, ai assisted.
 
 - interested in taking part in porting games to legacy consoles (PS3, PS Vita, PSP, etc...)
   
 
 ### What i'm doing rn?
-*Remark: I'm very lazy person.* 
-- Trying to code some python projects
+- Homelabbing
+- Doing some python projects
 - Doing some work with generative AI
-- I rarely create sites for my own projects, if needed
+- I rarely create sites for my own projects, if needed.
 - Having fun :D
+
+### Homelab specs
+- CPU: *Intel i3-4130*
+- RAM: *8GB DDR3 1600mhz*
+- Storage: *120GB SSD + 1TB HDD*
 
 
 p.s This page will be improved or updated sometimes
